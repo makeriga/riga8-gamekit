@@ -1,0 +1,20 @@
+X:1
+T:Teci, teci, kumeliņi
+T:(Run, run, little horse) - Latvian folk song (tautasdziesma)
+C:Traditional melody. Source: Die Klingende Brücke no. 105 (26.12.2018), page 1,
+C:unaccompanied melody ("Tautasdziesma"), no arranger named.
+C:https://www.klingendebruecke.de/wp-content/uploads/2019/02/0105_Tecitecikume_3_let.pdf
+%%  Source marking: "leggiero". No metronome mark in source (Q: is our choice).
+%%  Second half (Aijaijā, trallalā...) is repeated in the source (|: ... :|).
+M:2/4
+L:1/16
+Q:1/4=96
+K:F
+c2c2 A2F2 | B2d2 c2A2 | c2cB A2F2 | G2E2 F4 |
+w: Te-ci, te-ci, ku-me-li-ņi, te-vis-_ gai-da, ma-nis gaid'!
+|: F2D2 C4 | F2A2 c4 | GA B2 c2A2 | G2G2 F4 :|
+w: Ai-jai-jā, tral-la-lā, te-_ vis gai-da, ma-nis gaid'!
+%% Verses 2-4 (each: line 1, line 2, "Aijaijā, trallalā,", line 2 again):
+%% 2. Tevis gaida auzu sile, / manis jauna līgaviņ'!
+%% 3. Teci rikšus, kumeliņi, / neej soļus skaitīdams.
+%% 4. Vai es tevim auzas devu / pa vienai skaitīdams.

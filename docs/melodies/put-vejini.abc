@@ -1,0 +1,26 @@
+X:1
+T:Pūt, vējiņi
+T:(Blow, little wind) - Latvian folk song (tautasdziesma)
+C:Traditional melody. Source: harmonisation by Andrejs Jurjāns (1856-1922), 1884;
+C:engraved edition Die Klingende Brücke no. 85 (02.01.2019), page 1, top (soprano) voice.
+C:https://www.klingendebruecke.de/wp-content/uploads/2025/05/0085_Putvejinidze_3_let.pdf
+C:(The older URL .../2023/06/0085_Putvejinidze_3_let.pdf now returns 404.)
+C:Cross-checked against KB no. 150 (Adolf Lohmann harmonisation, 1954): identical soprano melody.
+%%  Jurjāns' harmonisation is the one sung at the end of the Latvian Song Festivals.
+%%  Tempo marking in source: "mēreni" (moderately); dynamics pp for verse 1.
+%%  Bar 1 beat 1 and bar 2 beat 2-3: soprano and alto share one notehead (unison E).
+M:3/4
+L:1/8
+Q:1/4=80
+K:E
+E2 B4 | GF E4 | A2 c4 | c2 B4 |
+w: Pūt, vē-ji-_ ņi, dzen lai-vi-ņu,
+FG A4 | B2 E4 | AG F4 | E6 |]
+w: aiz-_ dzen ma-ni Kur-_ ze-mē!
+%% Verses 2-7 (same tune, 8 = humming "mm..."):
+%% 2. Kurzemniece man solīja / sav' meitiņu malējiņ'.
+%% 3. Solīt sola, bet nedeva, / teic man' lielu dzērājiņ'.
+%% 4. Teic man' lielu dzērājiņu, / kumeliņa skrējējiņ'.
+%% 5. Kuŗu krogu es izdzēru, / kam noskrēju kumeliņ'?
+%% 6. Pats par savu naudu dzēru, / pats skrēj' savu kumeliņ'.
+%% 7. Pats precēju līgaviņu, / tēvam, mātei nezinot.

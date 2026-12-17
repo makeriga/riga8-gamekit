@@ -1,0 +1,21 @@
+X:1
+T:Rīga dimd!
+T:(Rīga rings / resounds) - Latvian folk song (tautasdziesma)
+C:Traditional melody. Source: Die Klingende Brücke no. 758 (17.03.2020), page 1,
+C:unaccompanied melody, no arranger named.
+C:https://www.klingendebruecke.de/wp-content/uploads/2020/03/0758_Rigadimdriga_3_let.pdf
+%%  Source markings: ff; bars 1-2 "sostenuto" with a fermata on each quarter note;
+%%  bar 3 "a tempo"; bar 6 "cresc.". No metronome mark in source (Q: is our choice).
+%%  Second half (Trallalla...) is repeated in the source (|: ... :|).
+M:2/4
+L:1/16
+Q:1/4=96
+K:A
+A3A Hc4 | A3A Hc4 | A2e2 d2B2 | A2F2 E4 |
+w: Rī-ga dimd! Rī-ga dimd! kas to Rī-gu dim-di-nāj'?
+|: C2E2 E4 | D2F2 F4 | E2E2 d2d2 | c2B2 A4 :|
+w: Tra-lla-lla, tra-lla-lla, kas to Rī-gu dim-di-nāj'?
+%% Verses 2-4 (each followed by "Trallalla, trallalla," + repeat of line 2):
+%% 2. Tai meitiņai pūru kala, / kam trejādi bāleliņ'.
+%% 3. Tēva brālis pūru kala, / mātes brālis atslēdziņ'.
+%% 4. Viņas pašas īstais brālis / zelta vāku liedināj'.

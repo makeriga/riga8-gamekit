@@ -1,0 +1,85 @@
+{
+  "tiles_wide": 15,
+  "tiles_high": 7,
+  "unique_tiles": 94,
+  "tile_0_is_blank": true,
+  "palette": [
+    "$0F",
+    "$38",
+    "$20",
+    "$32"
+  ],
+  "pixel_offset_in_tile_box": [
+    2,
+    3
+  ],
+  "logo_pixels": [
+    116,
+    50
+  ],
+  "letters": [
+    {
+      "char": "R",
+      "x0": 6.5,
+      "x1": 28.5,
+      "tile_cols": [
+        0,
+        3
+      ]
+    },
+    {
+      "char": "Ī",
+      "x0": 26.5,
+      "x1": 38.6,
+      "tile_cols": [
+        3,
+        4
+      ]
+    },
+    {
+      "char": "G",
+      "x0": 36.3,
+      "x1": 58.6,
+      "tile_cols": [
+        4,
+        7
+      ]
+    },
+    {
+      "char": "A",
+      "x0": 55.5,
+      "x1": 76.9,
+      "tile_cols": [
+        6,
+        9
+      ]
+    },
+    {
+      "char": "-",
+      "x0": 77.6,
+      "x1": 84.3,
+      "tile_cols": [
+        9,
+        10
+      ]
+    },
+    {
+      "char": "8",
+      "x0": 83.5,
+      "x1": 115.4,
+      "tile_cols": [
+        10,
+        14
+      ]
+    }
+  ],
+  "nam_layout": "row-major tile indices into this .chr (tile 0 = blank); add your CHR base",
+  "wordmark_cap_px": 24,
+  "has_subtitle": true,
+  "palette_use": {
+    "1": "wordmark (ENIG gold)",
+    "2": "drop line and subtitle (glow)",
+    "3": "accent (glow halo), free in the logo"
+  },
+  "mark": "R1 block wordmark, pixel-snapped"
+}

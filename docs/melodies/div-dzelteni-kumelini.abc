@@ -1,0 +1,30 @@
+X:1
+T:Div' dzelteni kumeliņi
+T:(Two golden-yellow horses) - Latvian folk song (tautasdziesma)
+C:Traditional melody. Source: Die Klingende Brücke no. 1881 (19.10.2017), page 1,
+C:unaccompanied melody, no arranger named.
+C:https://www.klingendebruecke.de/wp-content/uploads/2018/01/1881_Divdzeltenik_3_let.pdf
+%%  Chosen as the "lively, widely known" song (slot 4); "Kur tu teci, gailīti mans"
+%%  and "Div' dūjiņas gaisā skrēja" could not be obtained from a verifiable score.
+%%  No tempo word or metronome mark in source (Q: is our choice).
+%%  Bar 8-9: "No" is a quarter B tied to an eighth B carrying a fermata.
+%%  The second line of each verse is sung twice (bars 5-7, then 8-12).
+M:2/4
+L:1/16
+Q:1/4=100
+K:D
+D2A2 A2A2 | A2F2 D2D2 | d4 c2B2 | A4 d2 z2 |
+w: Div' dzel-te-ni ku-me-li-ņi, Ē, ku-me-li-ņi,
+B2G2 d2B2 | B2A2 A2F2 | A2BA G2E2 | D4 B4- |
+w: No jū-ri-ņas iz-pel-dē-ja, Tra-ri-di, ral-la-la. No
+HB2G2 d2B2 | B2A2 A2F2 | A2BA G2E2 | D8 |]
+w: jū-ri-ņas iz-pel-dē-ja, Tra-ri-di, ral-la-la.
+%% (Lyric note: "No" is held over the tied B (bar 8 -> 9); following ABC practice the
+%%  tied continuation note gets no syllable, so the last w: line starts with "jū".)
+%% Verses 2-7 (pattern: line 1, "Ē," + last word of line 1; line 2 + "Traridi, rallala" twice):
+%% 2. Vienam bija zelta segli, Ē, zelta segli, / Otram zīda iemauktiņi
+%% 3. Aiz priekiemi nezināju, Ē, nezināju, / Kuram lēkti mugurāi
+%% 4. Tam es lēcu mugurāi, Ē, mugurāi, / Kam tie zelta segli bija
+%% 5. Es apkalu kumeliņu, Ē, kumeliņu / Ar sudraba pakaviemi
+%% 6. Man bij kaltis i barotis, Ē, i barotis, / Es varēju kalnā jāti
+%% 7. Saskaldīju ledus kalnu, Ē, ledus kalnu / Deviņosi gabalosi

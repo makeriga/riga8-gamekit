@@ -1,0 +1,28 @@
+# Template music in sound v2 notation (docs/MUSIC_GUIDE.md). An original placeholder tune:
+# replace it with yours. Latvian folk tunes: start from docs/melodies/*.abc (verified scores).
+# Listen without ears: python3 ../../tools/render_music.py songs.txt --wav /tmp/out
+
+inst lead  vol=10,13,15,14,13,|11 duty=2 vib=12,2,5 rel=2
+inst chord vol=8,7,7,6,|5 duty=1 arp=|0,4,7 rel=3
+inst bass  vol=15*6,0
+drum kick  n12 vol=15,13,10,6,3,0 arp=0,1,2,3
+drum snare n6  vol=15,12,10,8,6,5,4,3,2,1,0 arp=0,0,1
+drum hat   n1  vol=8,5,2,0
+
+pat mel  C5:2 E5 G5 E5 | A5:4 G5 | F5:2 E5 D5 E5 | C5:8
+pat bas  @bass C3:4 G3 C3 G3 | F3:4 C4 G3 G2
+pat drm  kick:2 hat snare hat kick kick snare hat
+
+song tema bpm=120 rpb=4
+0: @lead label=top call mel call mel +5 goto=top
+1: @chord label=top C4:16 F4:8 G4:8 | F4:16 Bb4:8 C5:8 goto=top
+2: label=top call bas call bas +5 goto=top
+3: label=top call drm x4 goto=top
+
+inst coin vol=14,12,10,8,6,4,2,0 duty=2 arp=0,0,0,5,5,5,12
+sfx catch ch=1
+@coin B5:8
+
+inst thud vol=15,12,9,6,3,0 duty=0 pitch=-20,-30,-40
+sfx miss ch=1
+@thud E3:6

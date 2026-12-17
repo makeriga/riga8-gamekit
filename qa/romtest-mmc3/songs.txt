@@ -1,0 +1,6 @@
+# a short looping tune; with MUSIC_BANK = 2 the song lives in PRG bank 2
+song test bpm=150 rpb=4
+0: @2,12,4 [ C5:2 E5:2 G5:2 C6:2 G5:2 E5:2 ]
+2: [ C3:4 G2:4 C3:4 ]
+sfx blip ch=1
+@2,15,2 E6:2 B6:4

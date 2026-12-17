@@ -1,0 +1,7 @@
+# Python packages for the build tools and QA harness (scripts/setup.sh installs them).
+# Versions known to work with the bots and qa/harness/smoke.py.
+cynes==0.1.2
+nes-py==9.0.1
+numpy>=1.26
+pillow>=10
+pyyaml>=6

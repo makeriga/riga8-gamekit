@@ -1,0 +1,14 @@
+# build output (every game and the template build into their own build/)
+build/
+card/
+covers.png
+qa/results/
+qa/music-demo/*.wav
+*.log
+*.sav
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.DS_Store
+*.swp

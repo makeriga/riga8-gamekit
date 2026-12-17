@@ -1,0 +1,22 @@
+X:1
+T:Bēdu, manu lielu bēdu
+T:(Sorrow, my great sorrow) - Latvian folk song (tautasdziesma)
+C:Traditional melody. Source: Die Klingende Brücke no. 1543 (17.10.2017), page 1,
+C:unaccompanied melody, no arranger named.
+C:https://www.klingendebruecke.de/wp-content/uploads/2023/09/1543_Bedumanuliel_3_let.pdf
+%%  Source tempo word: "paātri" (rather fast). No metronome mark (Q: is our choice).
+%%  Form as printed: first half ends with a repeat sign (:|), refrain is |: ... :|.
+%%  Slurs in source: bar 1 A-G, bar 3 Bb-A, bar 7 C-D (one syllable each).
+M:4/4
+L:1/8
+Q:1/4=132
+K:F
+F2 F2 (A2G) F | E2 D2 C3 C | G2 G2 (B2A) G | G2 F2 F4 :|
+w: Bē-du, ma-_nu lie-lu bē-du es par bē-_du ne-bē-daj'.
+|: c2 c2 c2 c2 | dcBA G3 F | E2 C2 (C2D) E | F2 F2 F4 :|
+w: Ram-tai, ram-tai, ra-di-rī-di-rī-di, ram-tai rī-_di ral-la-la.
+%% Verses 2-5 (refrain "Ramtai, ramtai, radirīdirīdi, ramtai rīdi rallalā" after each):
+%% 2. Liku bēdas zem akmeņa, / Pāri gāju dziedādam'.
+%% 3. Es negāju noskumusi / Nevienāi vietiņā.
+%% 4. Ar dziesmiņu druvā gāju, / Ar valodu sētiņā.
+%% 5. Ja dzīvoju, tad dzīvoju, / Tad ir jautri padzīvoj'.

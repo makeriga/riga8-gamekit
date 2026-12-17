@@ -1,0 +1,140 @@
+# riga8 sound v2 showcase (docs/MUSIC_GUIDE.md walks through both songs).
+#   bedu   - "Bēdu, manu lielu bēdu" (Latvian folk, docs/melodies) arranged as a driving
+#            game tune: intro, A, B (refrain), bridge in D minor, breakdown, A' and B' a
+#            tone higher, turnaround; 50 bars, loops after ~90 s.
+#   vejini - "Pūt, vējiņi" (Latvian folk, 3/4) as a slow ballad: harp intro, three verses
+#            (the second re-harmonised, the third a semitone higher), interlude, outro.
+
+# ---- instruments: volume envelope (| = loop start), duty, arpeggio, pitch, vibrato, release
+inst lead   vol=10,13,15,14,13,|12 duty=2 vib=10,3,5 rel=2
+inst lead2  vol=15,14,13,|12 duty=1 arp=12,12,0 vib=8,3,5 rel=2
+inst harm   vol=8,11,12,11,|10 duty=1 vib=12,2,5 rel=2
+inst stab   vol=13,11,8,5,3,1,0 duty=0
+inst chord  vol=9,8,8,7,|6 duty=2 arp=|0,4,7 rel=2
+inst chordm vol=9,8,8,7,|6 duty=2 arp=|0,3,7 rel=2
+inst bass   vol=15*7,0
+inst bassl  vol=15
+inst flute  vol=3,6,8,9,10,|10 duty=2 vib=16,3,4 rel=4
+inst flute2 vol=4,8,10,11,|11 duty=1 vib=12,3,4 rel=4
+inst harp   vol=12,11,10,9,8,7,6,6,5,5,4,4,3,3,2,2,1 duty=2 arp=|0*3,4*3,7*3,12*3 rel=1
+inst wbass  vol=15*10,0
+
+# ---- drum kit: noise drums (period, mode) and a triangle kick, each an instrument + note
+drum kick  n12 vol=15,13,10,6,3,0 arp=0,1,2,3
+drum snare n6  vol=15,12,10,8,6,5,4,3,2,1,0 arp=0,0,1
+drum hat   n1  vol=8,5,2,0
+drum ohat  n1  vol=8,7,6,5,4,3,2,1,0
+drum crash n3  vol=14,13,12,11,10,9,8,8,7,7,6,6,5,5,4,4,3,3,2,2,1,1,0
+drum tkick C5  vol=15,15,15,15,0 pitch=-30,-50,-70,-90
+drum kickb n13 vol=7,5,3,1,0
+drum brush n4  vol=4,4,3,3,2,2,1,1,0
+drum shk   n2  vol=3,2,1,0
+
+# ---- bedu: patterns (one channel each; | is a bar line)
+pat verse     F5:4 F5 A5 G5:2 F5 | E5:4 D5 C5:6 C5:2 | G5:4 G5 Bb5 A5:2 G5 | G5:4 F5 F5:8
+pat verse_b   F5:4 F5:2 G5 A5:4/24 G5:2 F5 | E5:2 F5 E5 D5 C5:6 A4:2 | G5:4 G5:2 A5 Bb5:4 A5:2 G5 | A5:2 G5 F5:12
+pat refrain   C6:4/40 C6 C6 C6 | D6:2 C6 Bb5 A5 G5:6 F5:2 | E5:4 C5 C5 D5:2 E5 | F5:4 F5 F5:8
+pat refrain_h A5:4 A5 A5 A5 | Bb5:2 A5 G5 F5 E5:6 C5:2 | C5:4 A4 A4 Bb4:2 C5 | C5:4 C5 A4:8
+pat bridge    D6:4 A5:2 D6 F6:4 E6:2 D6 | D6:4 Bb5:2 D6 F6:4 D6 | E6:4 C6:2 E6 G6:4 F6:2 E6 | C#6:8 A5:4 E6
+pat bridge2   F6:4 E6:2 D6 C6:4 A5 | Bb5:4 A5:2 G5 F5:4 D5 | E5:4 F5:2 G5 A5:4 Bb5:2 C#6 | D6:12 r:4
+pat pad       @chord F4:16
+pat comp      @chord r:2 F4 r F4 r F4 r F4
+pat compm     @chordm r:2 F4 r F4 r F4 r F4
+pat stabs     @stab x:4 F5:2 x:6 F5:2 F5
+pat bF        @bass F3:2 F4 F3 F4 F3 F4 C4 F4
+pat bF2       @bass F3:2 F3 A3 A3 C4 C4 A3 G3
+pat brkb      @bass tkick:2 F3 x:4 tkick:2 tkick F4 C4
+pat beat      kick:2 hat snare hat kick kick snare hat:1 hat
+pat beat2     kick:2 hat snare ohat kick hat snare:1 snare snare:2
+pat crashb    crash:4 hat:2 snare hat kick snare hat
+pat fill      snare:1 snare snare snare snare:2 snare kick snare:1 snare snare:2 snare
+pat sparse    kick:4 hat kick hat
+
+song bedu bpm=132 rpb=4 swing=54 bar=16
+# pulse 1: melody. intro pickup, A, B, bridge, breakdown pickup, A' and B' a tone up, turnaround
+0: @lead x:48 C5:2 D5 E5 F5 G5:4 A5:2 Bb5 \
+   label=top \
+   call verse x2 call refrain x2 \
+   @lead2 call bridge call bridge2 \
+   x:48 @stab D5:2 E5 F#5 A5 C6:4 B5:2 A5 \
+   @lead2 call verse_b x2 +2 @lead call refrain x2 +2 \
+   G5:4 E5 C5 E5 | G5:2 A5 Bb5 C6 Bb5:4 A5:2 G5 \
+   goto=top
+# pulse 2: chords as fast arpeggios, harmony in the refrain, stabs in the breakdown
+1: v12 call pad call pad -5 call pad +5 call pad -5 \
+   label=top \
+   call comp call comp x2 -5 call comp  call comp call comp x2 -5 call comp \
+   @harm call refrain_h x2 \
+   call compm -3 call comp +5 call comp -5 call comp +4 \
+   call compm -3 call compm +2 call comp +4 call compm -3 \
+   call stabs call stabs +5 call stabs x2 -5 \
+   transpose=2 call comp call comp x2 -5 call comp  call comp call comp x2 -5 call comp \
+   @harm call refrain_h x2 \
+   transpose=0 call comp x2 -5 \
+   goto=top
+# triangle: long notes in the intro, driving octave bass, triangle kicks in the breakdown
+2: @bassl F3:16 C3 Bb2 C3 \
+   label=top \
+   call bF call bF x2 -5 call bF  call bF call bF x2 -5 call bF2 \
+   call bF call bF +5 call bF -5 call bF  call bF call bF +5 call bF -5 call bF2 \
+   call bF -3 call bF +5 call bF -5 call bF +4  call bF -3 call bF +2 call bF +4 call bF -3 \
+   call brkb call brkb +5 call brkb x2 -5 \
+   transpose=2 call bF call bF x2 -5 call bF  call bF call bF x2 -5 call bF2 \
+   call bF call bF +5 call bF -5 call bF  call bF call bF +5 call bF -5 call bF2 \
+   transpose=0 call bF x2 -5 \
+   goto=top
+# noise: sparse intro, crash on each section, a fill every 8 bars, quieter breakdown
+3: v10 call sparse x3 call fill \
+   label=top v15 \
+   call crashb call beat x6 call fill  call crashb call beat2 x6 call fill \
+   call crashb call beat x2 call fill  call crashb call beat call beat2 call fill \
+   v11 call sparse x3 call fill v15 \
+   call crashb call beat x6 call fill  call crashb call beat2 x6 call fill \
+   call beat call fill \
+   goto=top
+
+# ---- vejini: patterns (3/4: 12 rows a bar)
+pat vej     E5:4 B5:8 | G#5:2 F#5 E5:8 | A5:4 C#6:8 | C#6:4 B5:8 | F#5:2 G#5 A5:8 | B5:4 E5:8 | A5:2 G#5 F#5:8 | E5:12
+pat vej_b   E5:4 B5:6/16 A5:2 | G#5:2 F#5 E5:6 F#5:2 | A5:4 C#6:6 D#6:2 | E6:4~ B5:8 | F#5:2 G#5 A5:6 C#6:2 | B5:4 E5:8 | A5:2 G#5 F#5:6 D#5:2 | E5:12
+pat inter   B5:4 C#6 D#6 | E6:8 B5:4 | C#6:4 B5 A5 | B5:12
+pat wz      @wbass E3:4 B3 E4
+pat wz2     @wbass E3:4 G#3 B3
+pat waltz   kickb:4 brush brush
+pat waltz2  kickb:4 brush:2 shk brush:2 shk
+
+song vejini bpm=76 rpb=4 bar=12
+# pulse 1: harp intro, verse, ornamented verse, interlude, verse a semitone up, harp outro
+0: label=top transpose=0 \
+   @harp E5:12 A4 B4 E5 \
+   @flute v11 call vej @flute v13 call vej_b \
+   @flute2 call inter \
+   transpose=1 @flute2 v14 call vej_b \
+   @harp v12 E5:12 A4 B4 E5:12 \
+   goto=top
+# pulse 2: the melody again, 3 rows later and quieter: an echo
+1: echo=0,3,9
+# triangle: waltz bass (root, fifth, octave); verse 2 re-harmonised
+2: label=top transpose=0 \
+   call wz call wz +5 call wz -5 call wz \
+   call wz x2 call wz +5 call wz call wz -5 call wz call wz -5 call wz \
+   call wz call wz -3 call wz +5 call wz call wz +2 call wz2 call wz -5 call wz \
+   call wz x2 call wz +5 call wz -5 \
+   transpose=1 call wz call wz -3 call wz +5 call wz call wz +2 call wz2 call wz -5 call wz \
+   call wz call wz +5 call wz -5 call wz \
+   goto=top
+# noise: brushes, a shaker in the second verse, silence in the interlude
+3: label=top \
+   x:48 \
+   v9 call waltz x8 v10 call waltz2 x8 \
+   x:48 \
+   v11 call waltz2 x8 \
+   v8 call waltz x3 x:12 \
+   goto=top
+
+# ---- v2 sfx (instruments work in sfx too)
+inst coin vol=14,12,10,8,6,4,2,0 duty=2 arp=0,0,0,5,5,5,12
+inst zap  vol=15,13,11,9,7,5,3,1,0 duty=1 pitch=40,30,20,10
+sfx coin ch=1
+@coin B5:8
+sfx zap ch=0
+@zap C6:9

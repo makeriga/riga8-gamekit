@@ -1,0 +1,21 @@
+X:1
+T:Pūti, pūti, ziemeļīti
+T:(Blow, blow, north wind) - Latvian Christmas folk song (Ziemassvētku tautasdziesma), "kaladū" refrain
+C:Traditional melody. Source: Die Klingende Brücke no. 1940 (27.11.2024), page 1,
+C:unaccompanied melody, no arranger named.
+C:https://klingendebruecke.de/wp-content/uploads/2024/12/1940_Putiputiziem_3_let.pdf
+%%  Key signature one flat, the tune centres on D (D minor). Page 3 of the source has the same
+%%  tune a tone higher (E minor) with chord letters; we use page 1 and our own harmony.
+%%  No tempo word or metronome mark in the source (Q: is our choice).
+M:2/4
+L:1/16
+Q:1/4=112
+K:Dm
+D2E2 F2F2 | G2F2 E2D2 | F2E2 D4 | F2E2 D4 |
+w: Pū-ti, pū-ti, zie-me-ļī-ti, ka-la-dū, ka-la-dū,
+D2E2 F2F2 | G2F2 E2D2 | F2E2 D4 | F2E2 D4 |]
+w: zie-mas svēt-ku va-ka-ri-ņu, ka-la-dū, ka-la-dū.
+%% Verses 2-4 (each line followed by "kaladū, kaladū"):
+%% 2. Klētī pūti miežus, rudzus, / stallī bērus kumeliņus.
+%% 3. Eima bišu klausītiesi / ziemas svētku vakarāi.
+%% 4. Ja bitītes daiļi dzieda, / tad būs silta vasariņa.
