@@ -29,7 +29,7 @@ make && python3 qa/bot.py          # still the template, now under its new name
 |---|---|---|
 | `PROFILE = mmc3` (template default) | almost always | 256 KB PRG in 8 KB banks, up to 256 KB CHR in 1 KB banks, 8 KB battery RAM (high scores and saves on the SD card), scanline IRQ splits, the boot splash, room for sound v2 |
 | `PROFILE = nrom` (delete the `PROFILE` and `CHR_KB` lines) | a deliberately tiny game | 32 KB PRG, 8 KB CHR, no mapper. No boot splash (no CHR room), only 1 KB of BSS so the full sound v2 driver does not fit next to a game: v1 songs only |
-| own toolchain (like 12, 13, 14) | only with a good reason | you maintain the build; port the boot splash from `engine/boot_kit` (engine/README, "Asset kit") |
+| own toolchain (a few of our games use NESFab or plain assembly) | only with a good reason | you maintain the build; port the boot splash from `engine/boot_kit` (engine/README, "Asset kit") |
 
 MMC3 settings in the `Makefile`: `CHR_KB` = your 8 KB CHR pages x 8, **plus 8** (the boot
 splash takes the last 4 KB); `MUSIC_BANK = N` moves the songs out of HOME ROM when they grow
@@ -95,7 +95,8 @@ Your `metadata.txt` is what the console shows on its home screen: the name, a ta
 players, how two play (`modes`), its home-screen row (`shelf`) and a 300-1200 character
 description, in English and, after a `[lv]` line, in Latvian. The template has one to edit.
 Draw a `docs/cover.png` box if you can (else one is generated from your title screen) and a
-`docs/hero.png` (256 x 144, a scene with no text) for the home screen's hero. Rules and examples:
+`docs/hero.png` (256 x 144, a scene with no text) for the home screen's hero; name it in
+`metadata.txt` as `hero-shot: docs/hero.png`, or the tools take a gameplay screenshot instead. Rules and examples:
 [reference/METADATA.md](reference/METADATA.md).
 
 ```sh

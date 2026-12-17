@@ -12,8 +12,8 @@ and others). [AGENTS.md](../AGENTS.md) is what the agent reads; this page is for
 - An idea that fits on a postcard. The good ones on the console are small, specific and local: a
   trolleybus that must keep its poles on the wires, seagulls jousting over the Central Market, a
   sprat tin as a falling-block puzzle, an old moped climbing Latvia's 312-metre "mountain".
-- A few evenings. A playable first version takes an hour or two; a game people come back to takes
-  the passes below.
+- Patience. A first playable version comes quickly; a game people come back to takes the passes
+  below.
 
 ## 1. The first prompt
 
@@ -55,12 +55,12 @@ Keep sessions short and the build green; `PROGRESS.md` is how the next session p
 
 ## 3. The passes that make it good
 
-When the game plays, give the agent these briefs one at a time. Each is a pass the console's own
-games went through:
+When the game plays, give the agent these briefs one at a time. The console's own games went
+through the same passes:
 
 | Pass | Brief | What it does |
 |---|---|---|
-| Blind playtest | [briefs/PASS3_BRIEF.md](briefs/PASS3_BRIEF.md) | Plays it as a first-timer, writes down every moment of confusion, fixes them |
+| Blind playtest | [briefs/PASS3_BRIEF.md](briefs/PASS3_BRIEF.md) | Plays it as a first-timer, notes every moment of confusion and fixes it |
 | Presentation | [briefs/PASS4_BRIEF.md](briefs/PASS4_BRIEF.md) | Title, intro, endings, transitions: the game looks finished |
 | Soundtrack | [briefs/SOUNDTRACK_BRIEF.md](briefs/SOUNDTRACK_BRIEF.md) | Music for every scene and a sound for every action, in the engine's sound format |
 | Graphics polish | [reference/GFX_POLISH.md](reference/GFX_POLISH.md) | Palette, readability, flicker, the console's saturated colours |
@@ -75,7 +75,8 @@ about other games and git."
 ```text
 Write metadata.txt for the game as it is now (docs/reference/METADATA.md): a tagline, the
 modes and shelf, a 300-1200 character description in English and Latvian. Draw docs/hero.png
-(256 x 144, a scene with no text) and docs/cover.png (160 wide, readable at 44 x 60).
+(256 x 144, a scene with no text, named in metadata.txt as hero-shot) and docs/cover.png
+(160 wide, readable at 44 x 60).
 Run make check and make covers and show me covers.png.
 ```
 

@@ -14,6 +14,6 @@ This is the kit's template game, and the card the console shows for it. Replace 
 Stars fall from the night sky over a quiet yard, and you have thirty seconds to catch as many as you can before the round ends. Walk left and right; every star you catch rings, every star you miss is gone. Short, simple and there to be changed into something better.
 
 [lv]
-Šī ir komplekta paraugspēle un kartīte, ko konsole tai rāda. Aizstāj katru rindu ar savas spēles datiem: nosaukumu, kā to rāda titulekrāns, īsu aprakstu, spēlētāju skaitu un garāku aprakstu no 300 līdz 1200 zīmēm.
+Šī ir spēļu receptes paraugspēle un kartīte, ko konsole tai rāda. Aizstāj katru rindu ar savas spēles datiem: nosaukumu, kā to rāda titulekrāns, īsu aprakstu, spēlētāju skaitu un garāku aprakstu no 300 līdz 1200 zīmēm.
 
 No nakts debesīm pār klusu pagalmu krīt zvaigznes, un tev ir trīsdesmit sekundes, lai noķertu pēc iespējas vairāk. Ej pa kreisi un pa labi; katra noķertā zvaigzne iezvanās, katra palaistā garām ir zudusi. Īsa, vienkārša spēle, kas ir šeit, lai to pārvērstu par kaut ko labāku.

@@ -13,8 +13,8 @@ Three kinds of rule, in order of how hard they are:
 **The cartridge**
 - An iNES `.nes` file. Use the engine's MMC3 profile (mapper 4) unless you have a reason not to:
   256 KB PRG in 8 KB banks, up to 256 KB CHR in 1 KB banks, 8 KB battery RAM, scanline IRQ.
-  The NROM profile (mapper 0, 32 KB + 8 KB) works too. The console's core also runs mappers 0-3
-  and 7, but the engine and this kit are tested only on MMC3 and NROM.
+  The NROM profile (mapper 0, 32 KB + 8 KB) works too. The console's core runs other common
+  mappers too (1, 2, 3 and 7 among them), but the engine and this kit are tested only on MMC3 and NROM.
 - One game, one ROM. The pack step refuses anything over 256 KB PRG + 256 KB CHR.
 
 **The picture**
@@ -62,7 +62,7 @@ The full quality bar is [reference/AGENT_BRIEF.md](reference/AGENT_BRIEF.md). In
 - **Every screen looks intentional**: one palette, readable text, no stray tiles. Read your
   screenshots. [reference/GFX_POLISH.md](reference/GFX_POLISH.md) is the checklist.
 - **Every action has a sound**, the music fits the moment and loops cleanly. Low pulse-wave bass
-  and per-frame arpeggios sound like a drill on the console's speakers: bass on the triangle.
+  and per-frame arpeggios sound like a drill through a TV's speakers: put the bass on the triangle.
   [reference/MUSIC_GUIDE.md](reference/MUSIC_GUIDE.md).
 - **A high-score table with Latvian initials** (`engine/hiscore.h`) where a score makes sense.
 - **Latvian first.** The console speaks Latvian by default: give the game a Latvian and an English
@@ -75,7 +75,7 @@ The full quality bar is [reference/AGENT_BRIEF.md](reference/AGENT_BRIEF.md). In
 ## 3. House rules (for the card MAKE RIGA ships, and what we show)
 
 - **Original content only.** No characters, music, logos, names or level designs from other games,
-  films or brands, and no other companies' trademarks on screen or in the card. That includes the
+  films or brands, and no other companies' trademarks on screen or on the card. That includes the
   names of consoles: on screen it is RĪGA-8.
 - **Folk music from verified scores.** Traditional Latvian melodies are public domain, but only in
   their real form: take them from [melodies/](melodies/) or another verified score, never from
@@ -86,4 +86,4 @@ The full quality bar is [reference/AGENT_BRIEF.md](reference/AGENT_BRIEF.md). In
 - **Credits**: our own games say MAKE RIGA and no personal names. Yours can credit whom you like.
 
 If you would like your game considered for a future card, write to hello@makeriga.org with a link
-to it. We read everything; we cannot promise more than that.
+to it. We cannot promise more than a look.

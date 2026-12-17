@@ -92,8 +92,8 @@ repository.
   (nes-py skips MMC3).
 - You played it by hand from power-on as a stranger would, and read your screenshots: InfoNES
   colours, nothing in rows 0-3 or 236-239, no stray tiles, no flicker you did not plan.
-- The boot logo, a title screen with the game's name and SĀKT/START prompt, an idle timeout back to
-  the title, and an ending or credits screen.
+- It has the boot logo, a title screen with the game's name and a press-start prompt, an idle
+  timeout back to the title, and an ending or credits screen.
 - Every action has a sound; the music loops cleanly.
 - `metadata.txt` describes the game as it is now, `make check` passes, the box reads at 44 x 60.
 - README.md (pitch, controls, QA results) and PROGRESS.md are up to date.

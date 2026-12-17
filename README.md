@@ -5,8 +5,8 @@ This is the same engine, tools, test harness and rulebook that the console's own
 made with, packed so that you, or a coding agent working for you, can make a new one from an
 idea to a cartridge on the console's SD card.
 
-> **Latviski:** šī ir recepte, kā uztaisīt savu spēli RĪGA-8 konsolei: tas pats dzinējs, rīki,
-> testi un noteikumi, ar kuriem taisītas konsoles 31 spēle. Sāc ar sadaļu „Ātrais sākums” zemāk vai ar
+> **Latviski:** šī ir recepte, kā izveidot savu spēli RĪGA-8 konsolei: tas pats dzinējs, rīki,
+> testi un noteikumi, ar kuriem taisīta konsoles 31 spēle. Sāc ar sadaļu „Quick start” zemāk vai ar
 > [docs/RECIPE.md](docs/RECIPE.md), ja spēli taisīsi kopā ar mākslīgā intelekta aģentu.
 
 Every game is an ordinary NES-format cartridge image (`.nes`), so it also runs in any emulator
@@ -50,7 +50,7 @@ The kit is written so that a coding agent (Claude Code, Codex, Cursor and others
 game with you. [AGENTS.md](AGENTS.md) is its entry point. It holds the rules, the console's limits,
 the build and test loop and what "done" means. [docs/RECIPE.md](docs/RECIPE.md) is the recipe:
 a first prompt to paste, how to steer it, and the briefs for the passes that make a game good
-(a blind playtest, presentation, soundtrack). Most of the console's own games were made this way.
+(a blind playtest, presentation, a soundtrack). Most of the console's own games were made this way.
 
 ## What is in the box
 
@@ -76,8 +76,8 @@ An RP2350 microcontroller (two cores, 252 MHz) runs the InfoNES emulator core fr
 console's firmware ([makeriga/riga8-fw](https://github.com/makeriga/riga8-fw)) and loads games
 from a microSD card. The engine's MMC3 profile gives a game 256 KB of program ROM, up to 256 KB of
 graphics, 8 KB of battery RAM that is saved to the card, and scanline interrupts for split
-screens. Two controllers with a D-pad, A, B, IZVĒLE (Select) and SĀKT (Start). Picture and sound
-over one cable to the TV. What the core cannot do is in [docs/RULES.md](docs/RULES.md).
+screens. It has two controllers, each with a D-pad, A, B, IZVĒLE (Select) and SĀKT (Start), and
+sends picture and sound to the TV over one cable. What the core cannot do is in [docs/RULES.md](docs/RULES.md).
 
 ## Licence
 
